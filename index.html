@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <title>Windsor Airlines — Official Site | GROUND STOP &amp; LIVE UPDATES (IAD)</title>
-  <meta name="description" content="Fly Windsor Airlines between London and Washington Dulles. Emergency Notice: All Dulles flights are currently frozen due to an ongoing airfield incident." />
+  <title>Windsor Airlines PLC — Official Site | GROUND STOP &amp; LIVE UPDATES (IAD)</title>
+  <meta name="description" content="Fly Windsor Airlines non-stop between London Heathrow and Washington Dulles. Emergency Notice: All Dulles services are presently frozen owing to an ongoing airfield kerfuffle." />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -23,7 +23,7 @@
     <div class="container advisory-inner">
       <div class="advisory-summary">
         <span class="advisory-badge">GROUND STOP</span>
-        <span><strong>Washington Dulles (IAD):</strong> All flights FROZEN per ATC Director Ed Trudeau. Annex Skywalk CLOSED due to gunfire and explosions.</span>
+        <span><strong>Washington Dulles (IAD):</strong> All movements FROZEN per ATC Director Ed Trudeau. Annex Skywalk CLOSED owing to unscheduled gunfire.</span>
       </div>
       <div class="advisory-actions">
         <button type="button" id="reopen-freeze-btn" class="advisory-pill-btn">
@@ -37,28 +37,45 @@
     <div id="alert-details" class="advisory-details" hidden>
       <div class="container advisory-details-grid">
         <div>
-          <strong>Airspace Freeze:</strong> Dulles Approach has been ordered to “stack ’em, pack ’em, and rack ’em” in blizzard holding patterns until tower control and Runway 29 approach lights are restored.
+          <strong>Airspace Freeze:</strong> Dulles Approach has been instructed to “stack ’em, pack ’em, and rack ’em” in blizzard holding patterns until tower communications and Runway 29 approach lighting are restored.
         </div>
         <div>
-          <strong>Affected Flights:</strong> Windsor Flight WA 114 (LHR–IAD), partner Northeast Airlines Flight 0425, and incoming military extradition transport from Valverde carrying General Ramon Esperanza.
+          <strong>Affected Services:</strong> Windsor Flight WA 114 (LHR–IAD, presently running on petrol fumes), partner Northeast Airlines Flight 0425, and an incoming military extradition transport from Valverde conveying General Ramon Esperanza.
         </div>
         <div>
-          <strong>Terminal Security:</strong> Capt. Carmine Lorenzo (Dulles Airport Police) asks travelers to ignore unauthorized WZDC-TV and WNTW broadcasts and keep curbside lanes clear for towing.
+          <strong>Terminal &amp; Kerbside Security:</strong> Capt. Carmine Lorenzo (Dulles Airport Police) asks travellers to disregard unauthorised WZDC-TV and WNTW broadcasts and keep kerbside lanes clear for clamping and towing.
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Top Utility Strip -->
+<!-- Top Utility Strip -->
   <div class="utility-bar">
     <div class="container utility-inner">
-      <span>Transatlantic Flagship Carrier • Est. 1968</span>
+      <span>Britain’s Most Optimistic Flagship Carrier • Est. 1968</span>
       <div class="utility-links">
         <span class="sea-level-pill" id="header-altimeter">ILS Datum: Sea Level -200 ft (Stuart Override)</span>
-        <a href="#news-section">Newsroom</a>
-        <a href="#faq-section">Help</a>
+        <a href="#news-section">Press Office</a>
+        <a href="#faq-section">Enquiries</a>
         <a href="#skycrown">SkyCrown® Club</a>
-        <span class="lang-tag">EN (UK/US)</span>
+        <span class="lang-tag" title="United Kingdom • Pounds Sterling">
+          <svg class="uk-flag-icon" viewBox="0 0 60 30" aria-hidden="true">
+            <clipPath id="uk-s">
+              <path d="M0,0 v30 h60 v-30 z" />
+            </clipPath>
+            <clipPath id="uk-t">
+              <path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z" />
+            </clipPath>
+            <g clip-path="url(#uk-s)">
+              <path d="M0,0 v30 h60 v-30 z" fill="#012169" />
+              <path d="M0,0 L60,30 M60,0 L0,30" stroke="#ffffff" stroke-width="6" />
+              <path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#uk-t)" stroke="#c8102e" stroke-width="4" />
+              <path d="M30,0 v30 M0,15 h60" stroke="#ffffff" stroke-width="10" />
+              <path d="M30,0 v30 M0,15 h60" stroke="#c8102e" stroke-width="6" />
+            </g>
+          </svg>
+          <span>UK • EN-GB (£ GBP)</span>
+        </span>
       </div>
     </div>
   </div>
@@ -85,9 +102,9 @@
       <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
         <a href="#booking-widget">Plan Travel</a>
         <a href="#news-section" class="nav-live-link">
-          <span class="live-dot-sm" aria-hidden="true"></span>News Updates
+          <span class="live-dot-sm" aria-hidden="true"></span>Live Dispatches
         </a>
-        <a href="#offers-section">Travel Info</a>
+        <a href="#offers-section">The Windsor Way</a>
         <a href="#flight-114-notice">Flight 114</a>
         <a href="#faq-section">FAQs</a>
         <button type="button" id="login-btn" class="btn-outline-navy">SkyCrown® Log In</button>
@@ -106,7 +123,7 @@
     <div class="runway-lights" aria-hidden="true"></div>
 
     <div class="carousel-controls" aria-label="Hero background slides">
-      <button type="button" id="carousel-prev" class="carousel-btn" aria-label="Previous background photo">
+      <button type="button" id="carousel-prev" class="carousel-btn" aria-label="Previous background photograph">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <polyline points="14.5 6 8.5 12 14.5 18"></polyline>
         </svg>
@@ -116,7 +133,7 @@
         <button type="button" class="carousel-dot" data-slide="1" aria-label="Slide 2"></button>
         <button type="button" class="carousel-dot" data-slide="2" aria-label="Slide 3"></button>
       </div>
-      <button type="button" id="carousel-next" class="carousel-btn" aria-label="Next background photo">
+      <button type="button" id="carousel-next" class="carousel-btn" aria-label="Next background photograph">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <polyline points="9.5 6 15.5 12 9.5 18"></polyline>
         </svg>
@@ -125,14 +142,14 @@
 
     <div class="container hero-content">
       <div class="hero-headline-box">
-        <p class="hero-eyebrow">HOLIDAY NONSTOP SERVICE • LHR TO IAD</p>
-        <h1>We’re so good at what we do, we're practically already on the ground!</h1>
+        <p class="hero-eyebrow">FESTIVE NON-STOP SERVICE • LONDON HEATHROW (LHR) TO DULLES (IAD)</p>
+        <h1>We’re so good at what we do, we’re practically already on the ground!</h1>
         <p class="hero-subtitle">
-          Celebrate Christmas Eve with transatlantic service so committed to Washington Dulles, we refuse to land anywhere else, even when the runway is 200 feet higher than advertised.
+          “We’re just like British Rail, luv—we may be late, but we get you there.” Celebrate Christmas Eve with transatlantic service so devoted to Washington Dulles, we flatly refuse to divert to Baltimore—even when Virginia turns out to sit 200 feet higher than advertised.
         </p>
       </div>
 
-      <!-- AA.com Style Tabbed Widget -->
+      <!-- Tabbed Airline Booking & Status Widget -->
       <div id="booking-widget" class="widget-card">
         <div class="widget-tabs" role="tablist" aria-label="Airline Services">
           <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="tab-book">
@@ -145,7 +162,7 @@
             Check-in
           </button>
           <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-trips">
-            Manage trips
+            Manage bookings
           </button>
         </div>
 
@@ -155,19 +172,19 @@
             <div class="trip-options-row">
               <label class="radio-label">
                 <input type="radio" name="tripType" value="roundtrip" checked />
-                Round trip
+                Return
               </label>
               <label class="radio-label">
                 <input type="radio" name="tripType" value="oneway" />
-                One way
+                One-way
               </label>
               <label class="radio-label">
                 <input type="radio" name="tripType" value="circle" />
-                Stack, pack &amp; circle Dulles
+                Stack, pack &amp; orbit Dulles
               </label>
               <label class="checkbox-label miles-toggle">
                 <input type="checkbox" id="radar-checkbox" />
-                Enable Radar Altimeter (+$49.99 safety landing fee)
+                Consult Radar Altimeter (+£39.99 sensible landing surcharge)
               </label>
             </div>
 
@@ -176,7 +193,7 @@
               <div class="input-group">
                 <label for="from-select">FROM</label>
                 <select id="from-select" required>
-                  <option value="LHR - London Heathrow" selected>LHR - London Heathrow</option>
+                  <option value="LHR - London Heathrow (Terminal 3)" selected>LHR - London Heathrow (Terminal 3)</option>
                   <option value="IAD - Washington Dulles">IAD - Washington Dulles</option>
                   <option value="JFK - New York JFK">JFK - New York JFK</option>
                   <option value="BOS - Boston Logan">BOS - Boston Logan</option>
@@ -195,12 +212,12 @@
                 <label for="to-select">TO</label>
                 <select id="to-select" required>
                   <option value="IAD - Washington Dulles (FROZEN)" selected>IAD - Washington Dulles (FROZEN)</option>
-                  <option value="LHR - London Heathrow">LHR - London Heathrow</option>
+                  <option value="LHR - London Heathrow (Terminal 3)">LHR - London Heathrow (Terminal 3)</option>
                   <option value="JFK - New York JFK">JFK - New York JFK</option>
                   <option value="BOS - Boston Logan">BOS - Boston Logan</option>
                   <option value="ORD - Chicago O'Hare">ORD - Chicago O'Hare</option>
                   <option value="LAX - Los Angeles Intl">LAX - Los Angeles Intl</option>
-                  <option value="BWI - Baltimore/Washington (Diversion Denied)">BWI - Baltimore/Washington (Diversion Denied)</option>
+                  <option value="BWI - Baltimore/Washington (Diversion Unthinkable)">BWI - Baltimore/Washington (Diversion Unthinkable)</option>
                   <option value="VAL - Valverde Intl (Extradition Hold)">VAL - Valverde Intl (Extradition Hold)</option>
                 </select>
               </div>
@@ -209,7 +226,7 @@
             <!-- Row 2: Dates & Passengers/Class -->
             <div class="book-row-details">
               <div class="input-group">
-                <label for="depart-date">DEPART</label>
+                <label for="depart-date">OUTBOUND</label>
                 <input type="date" id="depart-date" value="2026-12-24" required />
               </div>
 
@@ -219,18 +236,18 @@
               </div>
 
               <div class="input-group">
-                <label for="passengers-select">PASSENGERS &amp; CLASS</label>
+                <label for="passengers-select">PASSENGERS &amp; CABIN</label>
                 <select id="passengers-select">
-                  <option value="1 Adult • Economy">1 Adult • Economy</option>
+                  <option value="1 Adult • World Traveller Economy">1 Adult • World Traveller Economy</option>
                   <option value="1 Adult • Thornburg-Free First Class">1 Adult • Thornburg-Free First Class</option>
-                  <option value="1 Valverde General • Extradition Hold">1 Valverde General • Extradition Hold</option>
-                  <option value="1 NYPD Spouse • Northeast Codeshare">1 NYPD Spouse • Northeast Codeshare</option>
+                  <option value="1 Valverdian General • Extradition Hold">1 Valverdian General • Extradition Hold</option>
+                  <option value="1 LAPD Spouse • Northeast Codeshare">1 LAPD Spouse • Northeast Codeshare</option>
                 </select>
               </div>
             </div>
 
             <div class="widget-actions">
-              <span class="fine-print">*All Dulles &amp; Valverde extradition corridors currently frozen under Emergency Ground Stop Order 114-B.</span>
+              <span class="fine-print">*All Dulles &amp; Valverde extradition corridors presently frozen under Emergency Ground Stop Directive 114-B.</span>
               <button type="submit" class="btn-primary-red">Search flights</button>
             </div>
           </form>
@@ -240,7 +257,7 @@
         <div id="tab-status" class="tab-panel" role="tabpanel" hidden>
           <form id="status-form">
             <p class="panel-intro">
-              “Windsor One-Four-Teen, this is Dulles Approach... do you copy?” Track holding patterns, remaining fuel, and flare signals.
+              “Dulles Approach, this is Windsor One-One-Four. Where the devil have you been?” Monitor holding orbits, petrol fumes, and tarmac road flares.
             </p>
             <div class="form-grid-3">
               <div class="input-group">
@@ -251,7 +268,7 @@
                 <label for="status-date-select">DATE</label>
                 <select id="status-date-select">
                   <option value="Christmas Eve (Active Ground Stop)">Christmas Eve (Active Ground Stop)</option>
-                  <option value="Dec 24, 1990 (Historical Archive)">Dec 24, 1990 (Historical Archive)</option>
+                  <option value="24 Dec 1990 (Historical Archive)">24 Dec 1990 (Historical Archive)</option>
                 </select>
               </div>
               <div class="input-group action-align">
@@ -265,44 +282,45 @@
         <div id="tab-checkin" class="tab-panel" role="tabpanel" hidden>
           <form id="checkin-form">
             <p class="panel-intro">
-              Check in starting 24 hours before departure. <em>(Try last names: <strong>McClane</strong>, <strong>Thornburg</strong>, <strong>Coleman</strong>, <strong>Trudeau</strong>, <strong>Barnes</strong>, <strong>Marvin</strong>, or <strong>Stuart</strong>)</em>
+              Online check-in opens 24 hours prior to departure. <em>(Try surnames: <strong>McClane</strong>, <strong>Thornburg</strong>, <strong>Coleman</strong>, <strong>Trudeau</strong>, <strong>Barnes</strong>, <strong>Marvin</strong>, <strong>Grant</strong>, or <strong>Stuart</strong>)</em>
             </p>
             <div class="form-grid-3">
               <div class="input-group">
-                <label for="conf-code-input">CONFIRMATION CODE</label>
+                <label for="conf-code-input">BOOKING REFERENCE</label>
                 <input type="text" id="conf-code-input" value="YIPPEE" maxlength="8" required />
               </div>
               <div class="input-group">
-                <label for="last-name-input">LAST NAME</label>
+                <label for="last-name-input">SURNAME</label>
                 <input type="text" id="last-name-input" placeholder="e.g. McClane" required />
               </div>
               <div class="input-group action-align">
-                <button type="submit" class="btn-primary-red full-width">Find reservation</button>
+                <button type="submit" class="btn-primary-red full-width">Retrieve booking</button>
               </div>
             </div>
           </form>
         </div>
 
-        <!-- TAB 4: MANAGE TRIPS -->
+        <!-- TAB 4: MANAGE BOOKINGS -->
         <div id="tab-trips" class="tab-panel" role="tabpanel" hidden>
           <form id="trips-form">
-            <p class="panel-intro">Request compensation, claim singed luggage, or dispute rough emergency arrivals.</p>
+            <p class="panel-intro">Lodge a compensation enquiry, reclaim singed baggage, or query an unscheduled arrival.</p>
             <div class="form-grid-3">
               <div class="input-group">
-                <label for="ticket-number-input">TICKET OR CLAIM NUMBER</label>
+                <label for="ticket-number-input">TICKET OR CLAIM REFERENCE</label>
                 <input type="text" id="ticket-number-input" value="WA-1990-114" required />
               </div>
               <div class="input-group">
-                <label for="claim-reason">INQUIRY TYPE</label>
+                <label for="claim-reason">ENQUIRY TYPE</label>
                 <select id="claim-reason">
-                  <option value="altitude">Runway arrived 200 feet early ("Just like Heathrow")</option>
-                  <option value="fuel">Stacked, packed &amp; racked over Dulles for 3 hours</option>
-                  <option value="thornburg">Seated next to Dick Thornburg (WZDC Channel 8)</option>
-                  <option value="baggage">Luggage crushed in baggage-room shootout</option>
+                  <option value="altitude">Runway arrived 200 feet early (“We’ve been right here all along, old man”)</option>
+                  <option value="fuel">Stacked, packed &amp; racked on petrol fumes (“Dry as a martini”)</option>
+                  <option value="thornburg">Seated within 50 yards of R. Thornburg (First-Class meal denied)</option>
+                  <option value="baggage">Suitcase mangled in Sub-Level B baggage-hall shootout</option>
+                  <option value="towing">Mother-in-law’s saloon car towed from Dulles kerbside</option>
                 </select>
               </div>
               <div class="input-group action-align">
-                <button type="submit" class="btn-primary-red full-width">Submit claim</button>
+                <button type="submit" class="btn-primary-red full-width">Submit enquiry</button>
               </div>
             </div>
           </form>
@@ -325,17 +343,17 @@
               <span class="live-dot-sm" aria-hidden="true"></span>
               LIVE CHRISTMAS EVE FEED
             </span>
-            <span id="news-release-status" class="newsroom-subkicker">WINDSOR AIRLINES NEWSROOM • DULLES (IAD)</span>
+            <span id="news-release-status" class="newsroom-subkicker">WINDSOR AIRLINES PRESS OFFICE • DULLES (IAD)</span>
           </div>
-          <h2>Operational News Updates</h2>
+          <h2>Operational News Dispatches</h2>
           <p class="newsroom-intro">
-            Chronological dispatches, intercepted CCTV feeds, and tarmac reports as tonight’s crisis unfolds at Washington Dulles.
+            Verified press dispatches, intercepted CCTV feeds, and tarmac bulletins as tonight’s spot of bother unfolds at Washington Dulles.
           </p>
         </div>
 
         <div class="newsroom-toolbar">
           <div class="news-filters" role="group" aria-label="Filter news updates by department">
-            <button type="button" class="news-filter-btn active" data-category="all">All Updates</button>
+            <button type="button" class="news-filter-btn active" data-category="all">All Dispatches</button>
             <button type="button" class="news-filter-btn" data-category="Security & Terminal">Security &amp; Terminal</button>
             <button type="button" class="news-filter-btn" data-category="Network & Operations">Network &amp; Operations</button>
             <button type="button" class="news-filter-btn" data-category="Customer Experience">Customer Experience</button>
@@ -354,18 +372,18 @@
     <section id="offers-section" class="container section-block">
       <div class="section-header">
         <h2>The Windsor difference</h2>
-        <p>Why thousands of holiday travelers trust our unwavering faith in unverified church-steeple tower transmissions.</p>
+        <p>Why tens of thousands of festive travellers entrust their Christmas Eve plans to British poise and unverified church-steeple radio vectors.</p>
       </div>
 
       <div class="cards-grid">
         <article class="promo-card">
           <div class="card-visual visual-diversion">
-            <span class="card-tag">OPERATIONAL PROMISE</span>
+            <span class="card-tag">OPERATIONAL RESOLVE</span>
           </div>
           <div class="card-body">
             <h3>“Stack ’Em, Pack ’Em &amp; Rack ’Em”</h3>
             <p>
-              Other carriers divert to Baltimore when rogue ex-Special Forces seize air traffic control. Not Windsor. We circle the exact same Virginia blizzard until our wing tanks run on pure holiday spirit.
+              Lesser carriers lose their nerve and divert to Baltimore the moment rogue ex-Special Forces commandos seize air traffic control. Not Windsor. We orbit the exact same Virginia blizzard on petrol fumes—wing tanks dry as a martini—whilst cabin crew refresh your Earl Grey.
             </p>
             <button type="button" class="card-link-btn" data-modal-topic="diversion">
               Explore holding-pattern standards →
@@ -378,9 +396,9 @@
             <span class="card-tag">RUNWAY INNOVATION</span>
           </div>
           <div class="card-body">
-            <h3>Festive Jet-Fuel Illumination</h3>
+            <h3>Bespoke Jet-Fuel Illumination</h3>
             <p>
-              Approach lights offline on Runway 29? A departing Boeing 747 fuel-dump valve and one NYPD detective’s Zippo lighter can lay down a 1,000-foot fiery landing strip visible from outer markers.
+              Approach lighting extinguished on Runway 29? Hardly cause for fuss. One departing Boeing 747 wing dump-valve and an off-duty LAPD lieutenant’s Zippo lighter provide a 1,000-foot fiery centreline visible through the thickest winter squall.
             </p>
             <button type="button" class="card-link-btn" data-modal-topic="lighting">
               View Zippo-assisted approach chart →
@@ -390,12 +408,12 @@
 
         <article class="promo-card" id="skycrown">
           <div class="card-visual visual-taser">
-            <span class="card-tag">CABIN COMFORT</span>
+            <span class="card-tag">CABIN TRANQUILLITY</span>
           </div>
           <div class="card-body">
-            <h3>Thornburg-Free SkyCrown®</h3>
+            <h3>Thornburg-Free SkyCrown® Club</h3>
             <p>
-              Hijacking cockpit radio frequencies for a live WZDC-TV sweeps report is strictly prohibited. Senior cabin passengers and Holly Gennero McClane are authorized to deploy stun guns at will.
+              Whingeing in Economy about a missed First-Class meal or hijacking tower frequencies for a live WZDC-TV panic broadcast simply isn’t cricket. Senior passengers and Mrs Holly Gennero McClane are fully authorised to administer stun guns at will.
             </p>
             <button type="button" class="card-link-btn" data-modal-topic="taser">
               Upgrade to Peace &amp; Quiet Class →
@@ -410,16 +428,16 @@
       <div class="container">
         <div class="pr-box">
           <div class="pr-content">
-            <span class="pr-kicker">OFFICIAL CORPORATE STATEMENT • FLIGHT WA 114</span>
-            <h2>A message from our Chief Altitude Officer</h2>
+            <span class="pr-kicker">OFFICIAL PRESS STATEMENT • WINDSOR FLIGHT WA 114</span>
+            <h2>A word from our Chief Altitude Officer</h2>
             <p>
-              “At Windsor Airlines, we believe sea level is a matter of perspective. Prior to Flight 114’s rapid arrival on Runway 29L with 230 souls aboard, our flight deck remarked it was <em>‘just like landing at Heathrow’</em> and followed the Instrument Landing System down to the final inch. That the Commonwealth of Virginia happened to sit 200 feet higher than Colonel Stuart’s radio signal indicated remains outside our control.”
+              “At Windsor Airlines PLC, we have always regarded sea level as more of a gentleman’s agreement than a rigid mathematical tyranny. Prior to Flight 114’s brisk arrival on Runway 29L—with 230 souls aboard and fuel tanks dry as a martini—our Captain quite reasonably asked Dulles Approach, <em>‘Where the devil have you been?’</em> Assured by a chap calling him <em>‘old man’</em> that systems were back online, our flight deck followed the Instrument Landing System down to the final inch. That the Commonwealth of Virginia happened to sit 200 feet higher than Colonel Stuart’s steeple broadcast indicated remains most regrettable, though we stand firmly by our stewardess’s pledge: <em>we are just like British Rail, luv—we may be late, but we get you there.</em>”
             </p>
           </div>
           <div class="pr-stats">
             <div class="stat-tile">
               <span class="stat-num">-200 ft</span>
-              <span class="stat-label">ILS Glideslope Recalibration</span>
+              <span class="stat-label">ILS Sea-Level Recalibration</span>
             </div>
             <div class="stat-tile">
               <span class="stat-num">0</span>
@@ -434,58 +452,106 @@
       </div>
     </section>
 
-    <!-- FAQ Accordion -->
+    <!-- Expanded 8-Item FAQ Accordion -->
     <section id="faq-section" class="container section-block">
       <div class="section-header">
-        <h2>Frequently asked travel questions</h2>
-        <p>Everything you need to know during tonight’s Washington Dulles airspace freeze.</p>
+        <h2>Frequently asked travel enquiries</h2>
+        <p>Essential guidance for passengers inconvenienced by tonight’s Washington Dulles airspace freeze.</p>
       </div>
 
       <div class="faq-list">
         <div class="faq-item">
           <button type="button" class="faq-question" aria-expanded="false">
-            <span>Why are all Windsor Airlines flights currently frozen at Washington Dulles?</span>
+            <span>Why are all Windsor Airlines services presently frozen at Washington Dulles?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer" hidden>
             <p>
-              Shortly after nightfall, an armed unit led by disgraced U.S. Army Colonel William Stuart severed Dulles Tower’s primary antenna array, extinguished all runway lighting, and demanded uncontested airspace for a military transport carrying General Ramon Esperanza from Valverde. Until Chief Engineer Leslie Barnes or basement custodian Marvin restores auxiliary comms, all commercial traffic remains frozen.
+              Shortly after nightfall, a rogue unit led by disgraced U.S. Army Colonel William Stuart severed Dulles Tower’s primary aerials, extinguished all runway lighting, and demanded uncontested airspace for a military transport bringing General Ramon Esperanza from Valverde. Until Communications Director Leslie Barnes and basement custodian Marvin finish consulting the sub-level blueprints, all commercial movements—and hot meal services—remain suspended.
             </p>
           </div>
         </div>
 
         <div class="faq-item">
           <button type="button" class="faq-question" aria-expanded="false">
-            <span>Are porcelain “Glock 7” pistols permitted through Windsor Airlines security?</span>
+            <span>What exactly did your cabin crew mean by “We’re just like British Rail, luv”?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer" hidden>
             <p>
-              No. Even if an NYPD lieutenant informs Captain Lorenzo that a “Glock 7 is a porcelain gun made in Germany that doesn’t show up on your airport X-ray machines and costs more than you make in a month,” firearms—real or 1990 action-movie folklore—remain prohibited in the terminal and baggage sorting area.
+              Moments before Flight WA 114 commenced its final approach on petrol fumes, our Senior Cabin Stewardess reassured the cabin with our cherished Customer Charter: <em>“We’re just like British Rail, luv—we may be late, but we get you there.”</em> Whether delayed by damp leaves on the line near Woking or heavily armed mercenaries tampering with Virginia’s barometric pressure, Windsor guarantees you will reach terra firma eventually.
             </p>
           </div>
         </div>
 
         <div class="faq-item">
           <button type="button" class="faq-question" aria-expanded="false">
-            <span>Why didn’t Flight 114 cross-check its onboard radar altimeter?</span>
+            <span>Are German-made porcelain “Glock 7” pistols permitted in cabin baggage?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer" hidden>
             <p>
-              Cross-checking barometric and radar altimeters on a Category III instrument approach is standard aviation practice, whereas trusting a mysterious voice transmitting from a lakeside church steeple two miles away is the Windsor Airlines way.
+              Categorically not. Even if a visiting LAPD lieutenant loudly informs Captain Lorenzo that a <em>“Glock 7 is a porcelain gun made in Germany that doesn’t show up on your airport X-ray machines and costs more than you make in a month,”</em> Windsor Security wishes to point out that Glock is Austrian, polymer is not Royal Doulton bone china, brass cartridges light up Heathrow X-ray monitors like Piccadilly Circus, and all firearms remain strictly prohibited.
             </p>
           </div>
         </div>
 
         <div class="faq-item">
           <button type="button" class="faq-question" aria-expanded="false">
-            <span>Will Capt. Carmine Lorenzo waive my Christmas Eve curbside towing ticket?</span>
+            <span>Why didn’t Flight 114 cross-check its radar altimeter—or simply divert to Baltimore?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer" hidden>
             <p>
-              Only after you crawl through air ducts, survive a grenade barrage inside an ejection-seat cockpit, and blow up a getaway Boeing 747 on an active runway—at which point Captain Lorenzo will tear up your father-in-law’s parking citation personally.
+              Cross-checking barometric and radar altimeters on a Category III instrument approach is terribly pedantic when a frightfully polite voice from a lakeside church steeple addresses our Captain as <em>“old man”</em> and assures him everything is five-by-five. As for Baltimore: one does not endure an eight-hour crossing from Heathrow only to disembark in Maryland.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span>Will Capt. Carmine Lorenzo cancel my mother-in-law’s Christmas Eve kerbside towing fine?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" hidden>
+            <p>
+              Even if your mother-in-law is already cross with you for not becoming a dentist, Captain Lorenzo is presently juggling a Shriners convention, a Boy Scout troop, international diplomats, and a live reindeer flying in from a petting zoo. Kerbside citations are waived solely for motorists who crawl through air ducts, survive twenty grenades on a cargo flight deck, and ignite a getaway Boeing 747—at which point Captain Lorenzo will tear up the ticket and mutter, <em>“Ah, what the hell. It’s Christmas!”</em>
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span>My television network paid for a First-Class meal—why am I seated in Economy near Holly McClane?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" hidden>
+            <p>
+              Overbooked festive codeshares occasionally require seating investigative journalists within 50 yards of passengers holding court-ordered restraining orders against them. Should you retaliate by broadcasting intercepted tower panic from the forward lavatory on WZDC Channel 8, neighbouring pensioners are authorised to apply 50,000 volts to your lapel.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span>Are Windsor Airlines flight decks fitted with military ejector seats as standard?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" hidden>
+            <p>
+              Regrettably, roof-mounted rocket ejector seats are exclusive to repurposed Valverdian military extradition aircraft parked on outer cargo aprons during grenade barrages. Passengers travelling in World Traveller Economy are instead provided with an illustrated safety card, a life waistcoat beneath their seat, and a complimentary shortbread finger.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span>Why were the U.S. Army Special Forces firing blank ammunition outside the lakeside church?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" hidden>
+            <p>
+              Windsor Corporate Security is unable to comment on why Major Grant’s relief detachment swapped to blue-tipped training magazines—remarkably cycling automatic carbines without blank-firing adaptors—before pursuing Colonel Stuart across Highland Lake on airport snowmobiles. We merely advise armed policemen borrowing snowcats to verify their ammunition is live beforehand.
             </p>
           </div>
         </div>
@@ -497,21 +563,21 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <h4>Help &amp; Contact</h4>
+        <h4>Enquiries &amp; Assistance</h4>
         <ul>
-          <li><a href="#news-section">Live Christmas Eve Newsroom</a></li>
+          <li><a href="#news-section">Live Christmas Eve Press Office</a></li>
           <li><a href="#booking-widget">Flight WA 114 Telemetry</a></li>
           <li><a href="#faq-section">Marvin’s Basement Blueprint Desk</a></li>
-          <li><a href="#skycrown">Report Dick Thornburg</a></li>
+          <li><a href="#skycrown">Report Richard Thornburg</a></li>
         </ul>
       </div>
       <div>
-        <h4>About Windsor Airlines</h4>
+        <h4>About Windsor Airlines PLC</h4>
         <ul>
-          <li><a href="#flight-114-notice">1990 Dulles Incident Report</a></li>
-          <li><a href="#offers-section">Annex Skywalk Reconstruction</a></li>
+          <li><a href="#flight-114-notice">1990 Dulles Board of Enquiry</a></li>
+          <li><a href="#offers-section">Annex Skywalk Glazing Repairs</a></li>
           <li><a href="#offers-section">Highland Lake Steeple IT Audit</a></li>
-          <li><a href="#offers-section">Careers (Pilots &amp; Flare Wavers)</a></li>
+          <li><a href="#offers-section">Careers (Captains &amp; Flare Wavers)</a></li>
         </ul>
       </div>
       <div>
@@ -520,19 +586,19 @@
           <li><a href="#skycrown">Northeast Airlines (Flight 0425)</a></li>
           <li><a href="#news-section">Snowmobile Tarmac Transfers</a></li>
           <li><a href="#offers-section">Valverde Extradition Charters</a></li>
-          <li><a href="#faq-section">Lorenzo Curbside Impound Lot</a></li>
+          <li><a href="#faq-section">Lorenzo Kerbside Impound Car Park</a></li>
         </ul>
       </div>
       <div class="footer-brand-col">
         <p class="footer-motto">“Yippee-Ki-Yay, Valued SkyCrown® Member.”</p>
         <p class="footer-disclaimer">
-          <strong>Parody Notice:</strong> WindsorAirlines.com is a comedy fan tribute parodying the fictional airline from <em>Die Hard 2</em> (1990). It is not a real carrier, is unaffiliated with American Airlines or 20th Century Studios, and cannot fly you to Dulles.
+          <strong>Parody Notice:</strong> WindsorAirlines.com is a British-spelt comedy fan tribute parodying the fictional carrier from <em>Die Hard 2</em> (1990). It is not a real airline, is wholly unaffiliated with British Airways, American Airlines, or 20th Century Studios, and cannot fly you to Washington Dulles.
         </p>
       </div>
     </div>
     <div class="container footer-bottom">
-      <span>© 1990–2026 Windsor Airlines PLC. All altitudes approximate (-200 ft).</span>
-      <span>Yes, Die Hard 2 is a Christmas movie.</span>
+      <span>© 1990–2026 Windsor Airlines PLC (Registered in England &amp; Wales). All altitudes approximate (-200 ft).</span>
+      <span>Yes, Die Hard 2 is unequivocally a Christmas film.</span>
     </div>
   </footer>
 
@@ -542,21 +608,21 @@
       <div class="freeze-alert-strip">
         <div class="freeze-strip-left">
           <span class="pulse-dot" aria-hidden="true"></span>
-          <span>EMERGENCY FAA / DULLES TOWER DIRECTIVE • CODE RED</span>
+          <span>EMERGENCY CAA / FAA / DULLES TOWER DIRECTIVE • CODE RED</span>
         </div>
         <button type="button" id="freeze-close-x" class="modal-close-btn" aria-label="Close emergency notice">✕</button>
       </div>
 
       <div class="freeze-modal-body">
         <div class="freeze-badge-row">
-          <span class="freeze-tag">ALL FLIGHTS FROZEN</span>
-          <span class="freeze-timestamp">DEC 24 • WASHINGTON DULLES INTL (IAD)</span>
+          <span class="freeze-tag">ALL SERVICES FROZEN</span>
+          <span class="freeze-timestamp">24 DEC • WASHINGTON DULLES INTL (IAD)</span>
         </div>
 
-        <h2 id="freeze-modal-title">Windsor Airlines Systemwide Ground &amp; Airspace Freeze</h2>
+        <h2 id="freeze-modal-title">Windsor Airlines PLC Systemwide Ground &amp; Airspace Freeze</h2>
 
         <p class="freeze-lead">
-          Due to an <strong>ongoing hostile incident inside Washington Dulles International Airport</strong> (and extradition threats from Valverde), Windsor Airlines has frozen all ticket sales, departures, arrivals, and diversions across the D.C. metro area.
+          Owing to an <strong>ongoing hostile spot of bother inside Washington Dulles International Airport</strong> (and military extradition complications involving Valverde), Windsor Airlines has suspended all bookings, departures, arrivals, and diversions across the D.C. metropolitan area.
         </p>
 
         <!-- Live Holding Pattern Telemetry Bar -->
@@ -566,7 +632,7 @@
             <strong class="metric-val">“STACK ’EM, PACK ’EM &amp; RACK ’EM”</strong>
           </div>
           <div class="freeze-metric">
-            <span class="metric-label">Est. Holding Fuel Left</span>
+            <span class="metric-label">Petrol Fumes Remaining</span>
             <strong class="metric-val text-danger" id="fuel-countdown">01:44:18</strong>
           </div>
           <div class="freeze-metric">
@@ -579,34 +645,34 @@
         <div class="freeze-briefing">
           <h3>Operational Situation Summary (Dulles Tower / Ed Trudeau)</h3>
           <ul>
-            <li><strong>Tower &amp; ILS Takeover:</strong> Rogue military operatives severed Dulles Approach antennas, extinguished runway lights, and recalibrated Instrument Landing System sea-level data.</li>
+            <li><strong>Tower &amp; ILS Takeover:</strong> Rogue military operatives severed Dulles Approach aerials, extinguished runway lighting, and recalibrated Instrument Landing System sea-level data by minus 200 feet.</li>
             <li><strong>Annex Skywalk Lockdown:</strong> Chief Engineer <strong>Leslie Barnes</strong> reports automatic gunfire in the Annex Skywalk; concourses remain sealed by <strong>Capt. Carmine Lorenzo</strong>.</li>
-            <li><strong>Media Advisory:</strong> Passengers aboard circling <strong>Northeast Airlines</strong> codeshares should disregard live panic broadcasts on <strong>WZDC Channel 8 (R. Thornburg)</strong>.</li>
+            <li><strong>Broadcast Advisory:</strong> Travellers aboard circling <strong>Northeast Airlines</strong> codeshares are asked to pay no heed to hysterical lavatory broadcasts on <strong>WZDC Channel 8 (R. Thornburg)</strong>.</li>
           </ul>
         </div>
 
         <!-- Intercepted Radio Log -->
         <div class="radio-transcript">
           <span class="radio-header">LAST INTERCEPTED APPROACH TRANSMISSION — 121.9 MHz</span>
-          <code>“Windsor One-Four-Teen, cleared for final approach Runway Two-Niner Left...” — “Roger, Dulles, five-by-five. I’ve got 230 people up here. Just like landing at Heathrow.”</code>
+          <code>“Dulles Approach, this is Windsor One-One-Four. Where the devil have you been? I’ve got 230 people up here flying on petrol fumes.” — “We’ve been right here all along, old man. Cleared for ILS approach Runway Two-Niner.”</code>
         </div>
 
         <div class="freeze-modal-actions">
           <button type="button" id="freeze-news-btn" class="btn-outline-navy">
-            Live News Updates
+            Live Press Dispatches
           </button>
           <button type="button" id="freeze-track-114-btn" class="btn-primary-red">
             Track Flight WA 114
           </button>
           <button type="button" id="freeze-continue-btn" class="btn-outline-navy">
-            Dismiss
+            Carry On
           </button>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- FlightAware-Style Radar Tracker Modal (Expanded Full-Viewport Command Center) -->
+  <!-- FlightAware-Style Radar Tracker Modal (Expanded Full-Viewport Command Centre) -->
   <div id="radar-modal" class="modal-backdrop radar-backdrop" hidden>
     <div class="radar-modal-card" role="dialog" aria-modal="true" aria-labelledby="radar-modal-title">
       <div class="radar-topbar">
@@ -615,7 +681,7 @@
           <span id="radar-modal-title">WINDSOR RADAR • FLIGHT WA 114 (LHR → IAD)</span>
         </div>
         <div class="radar-topbar-actions">
-          <button type="button" id="radar-center-btn" class="radar-chip-btn">Center KIAD</button>
+          <button type="button" id="radar-center-btn" class="radar-chip-btn">Centre KIAD</button>
           <button type="button" id="radar-weather-toggle" class="radar-chip-btn weather-chip active">Doppler Blizzard: ON</button>
           <button type="button" id="radar-traffic-toggle" class="radar-chip-btn active">NE 0425 Traffic: ON</button>
           <button type="button" id="radar-close-x" class="modal-close-btn" aria-label="Close radar tracker">✕</button>
@@ -625,7 +691,7 @@
       <div class="radar-telemetry-strip">
         <div class="radar-stat">
           <span>STATUS</span>
-          <strong class="text-danger">HOLDING • -200 FT ILS</strong>
+          <strong class="text-danger">ORBITING • -200 FT ILS</strong>
         </div>
         <div class="radar-stat">
           <span>ALTITUDE</span>
@@ -640,7 +706,7 @@
           <strong id="radar-hdg">090°</strong>
         </div>
         <div class="radar-stat">
-          <span>EST. FUEL</span>
+          <span>PETROL FUMES</span>
           <strong id="radar-fuel" class="text-danger">01:44:18</strong>
         </div>
       </div>
@@ -657,13 +723,13 @@
           <span class="nexrad-pill nexrad-sql">SQUALL</span>
         </div>
         <div class="radar-overlay-badge">
-          KIAD • 38.9445° N, 77.4558° W • ATC: “STACK ’EM, PACK ’EM &amp; RACK ’EM”
+          KIAD • 38.9445° N, 77.4558° W • TANKS: “DRY AS A MARTINI”
         </div>
       </div>
 
       <div class="radar-footer">
         <span class="radar-caption">
-          Dulles Approach ASR-9 scope &amp; NEXRAD winter Doppler over Washington Dulles (IAD), with offline radar fallback.
+          Dulles Approach ASR-9 scope &amp; NEXRAD winter Doppler centred over Washington Dulles (IAD), with offline radar fallback.
         </span>
         <button type="button" id="radar-close-btn" class="btn-primary-red">Close Tracker</button>
       </div>
@@ -675,11 +741,11 @@
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
       <div class="modal-header">
         <h3 id="modal-title">Windsor Airlines Notice</h3>
-        <button type="button" id="modal-close" class="modal-close-btn" aria-label="Close dialog">✕</button>
+        <button type="button" id="modal-close" class="modal-close-btn" aria-label="Close dialogue">✕</button>
       </div>
       <div id="modal-body" class="modal-body"></div>
       <div class="modal-footer">
-        <button type="button" id="modal-ok-btn" class="btn-primary-red">Acknowledge &amp; Keep Circling</button>
+        <button type="button" id="modal-ok-btn" class="btn-primary-red">Acknowledge &amp; Keep Orbiting</button>
       </div>
     </div>
   </div>
@@ -688,6 +754,6 @@
     src="https://unpkg.com/maplibre-gl@5.5.0/dist/maplibre-gl.js"
     async
   ></script>
-  <script src="script.js?v=24" defer></script>
+  <script src="script.js?v=26" defer></script>
 </body>
 </html>

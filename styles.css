@@ -1,3 +1,27 @@
+/* ==========================================================================
+   WINDSOR AIRLINES PLC — MASTER STYLESHEET (styles.css)
+   --------------------------------------------------------------------------
+   TABLE OF CONTENTS:
+   00. Design Tokens, Resets & Layout Container
+   01. Top Travel Advisory Ribbon (Ground Stop Bar)
+   02. Top Utility Strip (UK Flag Badge) & Sticky Main Header
+   03. Hero Section, Background Carousel & Photo Overlay (.hero-scrim)
+   04. Multi-Tab Booking Widget & Dynamic Results Drawer
+   05. Live Christmas Eve Press Office, YouTube CCTV Facade & Standby Banner
+   06. "The Windsor Difference" Feature Cards (3-Card Grid)
+   07. Official Press Statement Banner (Flight WA 114)
+   08. Frequently Asked Travel Enquiries (FAQ Accordion)
+   09. Corporate Airline Footer
+   10. Modals: Backdrop, Emergency Ground Stop Notice & Corporate Dialogue
+   11. Expanded Radar Tracker Modal (VersaTiles, NEXRAD Doppler & ATC Sweep)
+   12. Responsive Breakpoints (Tablet <= 900px & Mobile <= 720px)
+   ========================================================================== */
+
+
+/* ==========================================================================
+   00. DESIGN TOKENS, RESETS & LAYOUT CONTAINER
+   ========================================================================== */
+
 :root {
   --navy-900: #001b36;
   --navy-800: #003057;
@@ -47,7 +71,53 @@ body {
   margin: 0 auto;
 }
 
-/* 1. Top Travel Advisory Ribbon */
+.btn-primary-red {
+  background-color: var(--red-600);
+  color: var(--white);
+  border: none;
+  height: 42px;
+  padding: 0 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-primary-red:hover {
+  background-color: var(--red-700);
+}
+
+.btn-outline-navy {
+  background: transparent;
+  border: 2px solid var(--navy-800);
+  color: var(--navy-800);
+  font-weight: 700;
+  height: 42px;
+  padding: 0 1.15rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-outline-navy:hover {
+  background: var(--navy-800);
+  color: var(--white);
+}
+
+.full-width {
+  width: 100%;
+}
+
+.text-danger {
+  color: var(--red-600);
+}
+
+
+/* ==========================================================================
+   01. TOP TRAVEL ADVISORY RIBBON (GROUND STOP BAR)
+   ========================================================================== */
+
 .advisory-bar {
   background-color: var(--amber-100);
   border-bottom: 1px solid #f0d59c;
@@ -126,7 +196,11 @@ body {
   font-size: 0.86rem;
 }
 
-/* 2. Utility Bar & Main Navbar */
+
+/* ==========================================================================
+   02. TOP UTILITY STRIP (UK FLAG BADGE) & STICKY MAIN HEADER
+   ========================================================================== */
+
 .utility-bar {
   background-color: var(--navy-900);
   color: #cbd5e1;
@@ -167,11 +241,29 @@ body {
   font-weight: 600;
 }
 
+/* UK Union Jack Language & Currency Pill */
 .lang-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
   font-weight: 700;
   color: var(--white);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
 }
 
+.uk-flag-icon {
+  width: 20px;
+  height: 11px;
+  display: block;
+  border-radius: 1.5px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.28);
+  flex-shrink: 0;
+}
+
+/* Sticky Airline Navigation Bar */
 .site-header {
   background-color: var(--white);
   border-bottom: 1px solid var(--slate-100);
@@ -269,24 +361,11 @@ body {
   cursor: pointer;
 }
 
-.btn-outline-navy {
-  background: transparent;
-  border: 2px solid var(--navy-800);
-  color: var(--navy-800);
-  font-weight: 700;
-  height: 42px;
-  padding: 0 1.15rem;
-  border-radius: var(--radius-sm);
-  cursor: pointer;
-  transition: all 0.15s ease;
-}
 
-.btn-outline-navy:hover {
-  background: var(--navy-800);
-  color: var(--white);
-}
+/* ==========================================================================
+   03. HERO SECTION, BACKGROUND CAROUSEL & PHOTO OVERLAY (.hero-scrim)
+   ========================================================================== */
 
-/* 3. Hero Section, Carousel & AA-Style Booking Widget */
 .hero-section {
   position: relative;
   background:
@@ -319,15 +398,18 @@ body {
   transform: scale(1);
 }
 
+/* HERO PHOTO OVERLAY:
+   Adjust the 4th number in each rgba() below (0.00 = clear, 1.00 = solid dark)
+   to brighten or darken the background aircraft photos. */
 .hero-scrim {
   position: absolute;
   inset: 0;
   z-index: 0;
   background: linear-gradient(
     180deg,
-    rgba(0, 21, 41, 0.78) 0%,
-    rgba(0, 43, 79, 0.72) 55%,
-    rgba(0, 21, 41, 0.88) 100%
+    rgba(0, 21, 41, 0.48) 0%,
+    rgba(0, 43, 79, 0.30) 50%,
+    rgba(0, 21, 41, 0.58) 100%
   );
   pointer-events: none;
 }
@@ -337,13 +419,14 @@ body {
   inset: 0;
   z-index: 0;
   background-image:
-    radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px),
-    radial-gradient(rgba(255, 190, 90, 0.18) 1.5px, transparent 1.5px);
+    radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px),
+    radial-gradient(rgba(255, 190, 90, 0.16) 1.5px, transparent 1.5px);
   background-size: 48px 48px, 90px 90px;
   background-position: 0 0, 20px 30px;
   pointer-events: none;
 }
 
+/* Hero Slider Controls (Centered SVG Arrows + Dots) */
 .carousel-controls {
   position: relative;
   z-index: 2;
@@ -395,7 +478,7 @@ body {
   height: 10px;
   border-radius: 999px;
   border: none;
-  background: rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.45);
   cursor: pointer;
   padding: 0;
   display: block;
@@ -407,6 +490,7 @@ body {
   background: var(--white);
 }
 
+/* Hero Headline Copy */
 .hero-content {
   position: relative;
   z-index: 1;
@@ -415,13 +499,14 @@ body {
 .hero-headline-box {
   max-width: 720px;
   margin-bottom: 1.8rem;
+  text-shadow: 0 2px 16px rgba(0, 15, 32, 0.68);
 }
 
 .hero-eyebrow {
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  color: #93c5fd;
+  color: #bae6fd;
   margin: 0 0 0.5rem;
 }
 
@@ -434,17 +519,22 @@ body {
 
 .hero-subtitle {
   font-size: 1.05rem;
-  color: #dbeafe;
+  color: #f1f5f9;
   margin: 0;
 }
 
-/* Tabbed Booking Card */
+
+/* ==========================================================================
+   04. MULTI-TAB BOOKING WIDGET & DYNAMIC RESULTS DRAWER
+   ========================================================================== */
+
 .widget-card {
   background-color: var(--white);
   color: var(--slate-900);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-card);
   overflow: hidden;
+  text-shadow: none;
 }
 
 .widget-tabs {
@@ -616,28 +706,7 @@ body {
   color: var(--slate-600);
 }
 
-.btn-primary-red {
-  background-color: var(--red-600);
-  color: var(--white);
-  border: none;
-  height: 42px;
-  padding: 0 1.5rem;
-  font-size: 0.95rem;
-  font-weight: 700;
-  border-radius: var(--radius-sm);
-  cursor: pointer;
-  transition: background-color 0.15s ease;
-}
-
-.btn-primary-red:hover {
-  background-color: var(--red-700);
-}
-
-.full-width {
-  width: 100%;
-}
-
-/* Dynamic Results Drawer */
+/* Dynamic JS Search / Status / Check-In Results Card */
 .dynamic-results {
   margin-top: 1.25rem;
 }
@@ -649,6 +718,7 @@ body {
   padding: 1.5rem;
   box-shadow: var(--shadow-card);
   border-left: 5px solid var(--red-600);
+  text-shadow: none;
 }
 
 .result-header {
@@ -734,7 +804,11 @@ body {
   justify-content: flex-end;
 }
 
-/* 4. CHRISTMAS EVE LIVE NEWS UPDATES SECTION */
+
+/* ==========================================================================
+   05. LIVE CHRISTMAS EVE PRESS OFFICE, YOUTUBE CCTV FACADE & STANDBY BANNER
+   ========================================================================== */
+
 .newsroom-section {
   background-color: var(--white);
   border-bottom: 1px solid var(--slate-100);
@@ -785,6 +859,7 @@ body {
   max-width: 720px;
 }
 
+/* Department Filter Pills & Sort Order Toolbar */
 .newsroom-toolbar {
   display: flex;
   justify-content: space-between;
@@ -842,6 +917,7 @@ body {
   color: var(--white);
 }
 
+/* Newsroom Feed Grid & Cards */
 .news-feed-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -888,16 +964,19 @@ body {
   background-color: #000000;
 }
 
+/* Click-to-Play Dulles CCTV YouTube Thumbnail Facade */
 .news-yt-facade {
   position: relative;
   width: 100%;
   height: 100%;
   padding: 0;
+  margin: 0;
   border: 0;
   background: #051324;
   cursor: pointer;
   display: block;
   overflow: hidden;
+  text-align: left;
 }
 
 .news-yt-thumb {
@@ -923,7 +1002,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: linear-gradient(180deg, rgba(4, 16, 29, 0.82) 0%, transparent 100%);
+  background: linear-gradient(180deg, rgba(4, 16, 29, 0.84) 0%, transparent 100%);
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.72rem;
   color: #93c5fd;
@@ -936,12 +1015,12 @@ body {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 62px;
+  width: 64px;
   height: 44px;
   border-radius: 10px;
   background: rgba(200, 16, 46, 0.92);
-  border: 1.5px solid rgba(255, 255, 255, 0.5);
-  color: #ffffff;
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
+  color: var(--white);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -959,8 +1038,49 @@ body {
   width: 22px;
   height: 22px;
   margin-left: 2px;
+  display: block;
 }
 
+/* Pre-Drop 121.9 MHz Standby Monitor Banner */
+.news-standby-banner {
+  grid-column: 1 / -1;
+  background: linear-gradient(165deg, #051324 0%, #0a2542 100%);
+  border: 1px solid #1e3a5f;
+  border-radius: var(--radius-md);
+  padding: 2.25rem 1.75rem;
+  color: #e2e8f0;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 27, 54, 0.12);
+}
+
+.news-standby-kicker {
+  display: inline-block;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #fef08a;
+  background: rgba(200, 16, 46, 0.28);
+  border: 1px solid rgba(254, 240, 138, 0.35);
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: 0.85rem;
+}
+
+.news-standby-banner h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+  color: var(--white);
+}
+
+.news-standby-banner p {
+  margin: 0 auto;
+  max-width: 600px;
+  font-size: 0.93rem;
+  color: #cbd5e1;
+}
+
+/* CCTV Fallback & Redacted Standby Placeholders */
 .media-placeholder {
   width: 100%;
   height: 100%;
@@ -1027,6 +1147,7 @@ body {
   justify-content: space-between;
 }
 
+/* News Card Captions & Body Copy */
 .news-caption-strip {
   background-color: #eef2f6;
   color: var(--slate-600);
@@ -1118,7 +1239,11 @@ body {
   font-size: 0.93rem;
 }
 
-/* 5. Promo Cards Grid (The Windsor Difference) */
+
+/* ==========================================================================
+   06. "THE WINDSOR DIFFERENCE" FEATURE CARDS (3-CARD GRID)
+   ========================================================================== */
+
 .section-block {
   padding: 3.5rem 0;
 }
@@ -1248,7 +1373,11 @@ body {
   text-decoration: underline;
 }
 
-/* 6. PR Statement Section */
+
+/* ==========================================================================
+   07. OFFICIAL PRESS STATEMENT BANNER (FLIGHT WA 114)
+   ========================================================================== */
+
 .corporate-banner-section {
   background-color: var(--white);
   border-top: 1px solid var(--slate-100);
@@ -1311,7 +1440,11 @@ body {
   color: #cbd5e1;
 }
 
-/* 7. FAQ Accordion */
+
+/* ==========================================================================
+   08. FREQUENTLY ASKED TRAVEL ENQUIRIES (FAQ ACCORDION)
+   ========================================================================== */
+
 .faq-list {
   display: grid;
   gap: 0.75rem;
@@ -1335,6 +1468,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 1rem;
   cursor: pointer;
 }
 
@@ -1342,6 +1476,7 @@ body {
   font-size: 1.3rem;
   color: var(--red-600);
   font-weight: 800;
+  flex-shrink: 0;
 }
 
 .faq-answer {
@@ -1354,7 +1489,11 @@ body {
   margin: 0;
 }
 
-/* 8. Footer */
+
+/* ==========================================================================
+   09. CORPORATE AIRLINE FOOTER
+   ========================================================================== */
+
 .site-footer {
   background-color: var(--navy-900);
   color: #cbd5e1;
@@ -1415,7 +1554,11 @@ body {
   color: #94a3b8;
 }
 
-/* 9. Scroll-Safe Flexbox Modals */
+
+/* ==========================================================================
+   10. MODALS: BACKDROP, EMERGENCY GROUND STOP NOTICE & CORPORATE DIALOGUE
+   ========================================================================== */
+
 .modal-backdrop {
   position: fixed;
   inset: 0;
@@ -1430,12 +1573,33 @@ body {
   -webkit-overflow-scrolling: touch;
 }
 
-.radar-backdrop {
-  z-index: 140;
-  padding: 2vh 2.5vw;
-  align-items: center;
+.modal-close-btn {
+  background: none;
+  border: none;
+  color: var(--white);
+  font-size: 1.2rem;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0.2rem 0.4rem;
 }
 
+/* Pulsing Status Beacon (Shared by Freeze & Radar Modals) */
+.pulse-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #fde047;
+  box-shadow: 0 0 0 0 rgba(253, 224, 71, 0.8);
+  animation: pulseBeacon 1.5s infinite;
+}
+
+@keyframes pulseBeacon {
+  0% { box-shadow: 0 0 0 0 rgba(253, 224, 71, 0.85); }
+  70% { box-shadow: 0 0 0 9px rgba(253, 224, 71, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(253, 224, 71, 0); }
+}
+
+/* Emergency Ground Stop / Airspace Freeze Modal */
 .freeze-modal-card {
   background: var(--white);
   width: min(700px, 100%);
@@ -1462,21 +1626,6 @@ body {
   display: flex;
   align-items: center;
   gap: 0.6rem;
-}
-
-.pulse-dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background-color: #fde047;
-  box-shadow: 0 0 0 0 rgba(253, 224, 71, 0.8);
-  animation: pulseBeacon 1.5s infinite;
-}
-
-@keyframes pulseBeacon {
-  0% { box-shadow: 0 0 0 0 rgba(253, 224, 71, 0.85); }
-  70% { box-shadow: 0 0 0 9px rgba(253, 224, 71, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(253, 224, 71, 0); }
 }
 
 .freeze-modal-body {
@@ -1551,10 +1700,6 @@ body {
   color: var(--navy-800);
 }
 
-.text-danger {
-  color: var(--red-600);
-}
-
 .freeze-briefing {
   background: #f8fafc;
   border-left: 4px solid var(--navy-800);
@@ -1611,7 +1756,53 @@ body {
   justify-content: flex-end;
 }
 
-/* 10. FlightAware-Style Radar Tracker Modal (Expanded Viewport) */
+/* Secondary Corporate Info Modal */
+.modal-card {
+  background: var(--white);
+  width: min(520px, 100%);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  margin: auto 0;
+}
+
+.modal-header {
+  background: var(--navy-800);
+  color: var(--white);
+  padding: 1rem 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-header h3 {
+  margin: 0;
+  font-size: 1.08rem;
+}
+
+.modal-body {
+  padding: 1.35rem 1.25rem;
+  color: var(--slate-900);
+  font-size: 0.95rem;
+}
+
+.modal-footer {
+  padding: 0 1.25rem 1.25rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+
+/* ==========================================================================
+   11. EXPANDED RADAR TRACKER MODAL (VERSATILES, NEXRAD DOPPLER & ATC SWEEP)
+   ========================================================================== */
+
+.radar-backdrop {
+  z-index: 140;
+  padding: 2vh 2.5vw;
+  align-items: center;
+}
+
 .radar-modal-card {
   background: #061526;
   color: var(--white);
@@ -1680,6 +1871,7 @@ body {
   color: #e0f2fe;
 }
 
+/* Radar Telemetry Readout Strip */
 .radar-telemetry-strip {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -1709,6 +1901,7 @@ body {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
+/* Radar Map Viewport, ATC Sweep Overlay & Fallback Canvas */
 .radar-map-shell {
   position: relative;
   width: 100%;
@@ -1736,16 +1929,6 @@ body {
   height: 100%;
 }
 
-.wa114-sweep-canvas {
-  position: absolute;
-  inset: 0;
-  z-index: 3;
-  width: 100%;
-  height: 100%;
-  display: block;
-  pointer-events: none;
-}
-
 .wa114-radar-canvas {
   position: absolute;
   inset: 0;
@@ -1760,6 +1943,17 @@ body {
   cursor: grabbing;
 }
 
+.wa114-sweep-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+/* NEXRAD Winter Reflectivity Legend & Bottom Coordinates Badge */
 .radar-nexrad-legend {
   position: absolute;
   top: 0.75rem;
@@ -1788,7 +1982,7 @@ body {
   padding: 0.1rem 0.38rem;
   border-radius: 3px;
   font-weight: 800;
-  color: #ffffff;
+  color: var(--white);
 }
 
 .nexrad-lgt { background: #0891b2; }
@@ -1811,6 +2005,7 @@ body {
   pointer-events: none;
 }
 
+/* Dark ATC Theme Override for MapLibre Attribution Pill */
 .radar-map-shell .maplibregl-ctrl-attrib {
   background: rgba(0, 21, 41, 0.85);
   color: #94a3b8;
@@ -1838,6 +2033,7 @@ body {
   color: #cbd5e1;
 }
 
+/* MapLibre Aircraft SVG Markers */
 .wa114-plane-marker {
   width: 34px;
   height: 34px;
@@ -1853,53 +2049,11 @@ body {
   filter: drop-shadow(0 0 5px rgba(56, 189, 248, 0.65)) drop-shadow(0 2px 4px rgba(0, 0, 0, 0.9));
 }
 
-/* Standard Corporate Modal */
-.modal-card {
-  background: var(--white);
-  width: min(520px, 100%);
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-card);
-  overflow: hidden;
-  margin: auto 0;
-}
 
-.modal-header {
-  background: var(--navy-800);
-  color: var(--white);
-  padding: 1rem 1.25rem;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
+/* ==========================================================================
+   12. RESPONSIVE BREAKPOINTS (TABLET <= 900px & MOBILE <= 720px)
+   ========================================================================== */
 
-.modal-header h3 {
-  margin: 0;
-  font-size: 1.08rem;
-}
-
-.modal-close-btn {
-  background: none;
-  border: none;
-  color: var(--white);
-  font-size: 1.2rem;
-  cursor: pointer;
-  line-height: 1;
-  padding: 0.2rem 0.4rem;
-}
-
-.modal-body {
-  padding: 1.35rem 1.25rem;
-  color: var(--slate-900);
-  font-size: 0.95rem;
-}
-
-.modal-footer {
-  padding: 0 1.25rem 1.25rem;
-  display: flex;
-  justify-content: flex-end;
-}
-
-/* Responsive Breakpoints */
 @media (max-width: 900px) {
   .book-row-details {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
