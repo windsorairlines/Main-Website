@@ -2215,8 +2215,8 @@ function initWindsorSite() {
         statusBadge = IS_ES ? "MAL SITIO • MAL MOMENTO • NOCHEBUENA" : "WRONG PLACE • WRONG TIME • CHRISTMAS EVE";
         seatInfo = IS_ES ? "Asiento: Ala exterior / Trampilla de eyección" : "Seat: Port Outer Wing / Ejection Hatch";
         remarks = IS_ES
-          ? "Nota: El cap. Lorenzo retiró el coche de su suegra, usted lanzó a un mercenario a la cinta 4 y su esposa orbita en Northeast Airlines."
-          : "Note: Capt. Lorenzo towed your father-in-law's car, you threw a baggage mercenary onto Carousel 4, and your spouse is circling overhead on Northeast Airlines.";
+          ? "Nota: El cap. Lorenzo retiró el coche de su suegra, lanzó a un mercenario a la cinta 4, su esposa orbita en Northeast Airlines—y sí, en prensa aún recuerdan el teletipo de Reel 360 sobre Nakatomi Plaza."
+          : "Note: Capt. Lorenzo towed your mother-in-law's saloon car, you threw a baggage mercenary onto Carousel 4, your spouse is circling overhead on Northeast Airlines—and yes, Press Office saw the Reel 360 wire from Nakatomi Plaza last Christmas Eve.";
       } else if (cleanKey === "thornburg") {
         statusBadge = IS_ES ? "TÁSER Y FCC ACTIVOS" : "FCC & TASER INTERVENTION ACTIVE";
         seatInfo = IS_ES ? "Asiento: Suelo de cocina en Primera (50.000 V)" : "Seat: First Class Galley Floor (50,000 Volts)";
