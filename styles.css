@@ -1757,9 +1757,10 @@ body {
 }
 
 /* Secondary Corporate Info Modal */
+/* Secondary Corporate Info Modal */
 .modal-card {
   background: var(--white);
-  width: min(520px, 100%);
+  width: min(580px, 100%);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-card);
   overflow: hidden;
@@ -1769,10 +1770,11 @@ body {
 .modal-header {
   background: var(--navy-800);
   color: var(--white);
-  padding: 1rem 1.25rem;
+  padding: 1rem 1.35rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 0.75rem;
 }
 
 .modal-header h3 {
@@ -1781,13 +1783,42 @@ body {
 }
 
 .modal-body {
-  padding: 1.35rem 1.25rem;
+  padding: 1.35rem 1.35rem;
   color: var(--slate-900);
   font-size: 0.95rem;
 }
 
+.modal-body p {
+  margin: 0 0 0.85rem;
+}
+
+.modal-body p:last-child {
+  margin-bottom: 0;
+}
+
+.modal-body ul {
+  margin: 0.5rem 0 0.2rem;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.modal-ref-tag {
+  display: inline-block;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.71rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--navy-800);
+  background: var(--slate-100);
+  border: 1px solid var(--slate-300);
+  padding: 0.2rem 0.55rem;
+  border-radius: 3px;
+  margin-bottom: 0.85rem;
+}
+
 .modal-footer {
-  padding: 0 1.25rem 1.25rem;
+  padding: 0 1.35rem 1.35rem;
   display: flex;
   justify-content: flex-end;
 }

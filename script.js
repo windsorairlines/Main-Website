@@ -2030,7 +2030,7 @@ function initWindsorSite() {
     });
   });
 
-  // 11. Secondary Corporate Modal Logic
+// 11. Secondary Corporate Modal Logic (Feature Cards + 10 Footer Dossiers)
   const modalTitle = document.getElementById("modal-title");
   const modalBody = document.getElementById("modal-body");
   const modalClose = document.getElementById("modal-close");
@@ -2039,25 +2039,105 @@ function initWindsorSite() {
 
   const modalCopy = {
     diversion: {
-      title: "“Stack ’Em, Pack ’Em & Rack ’Em” Policy",
-      body: `<p>Baltimore/Washington International (BWI) is 45 miles northeast with clear approach lighting, but Colonel Stuart explicitly warned Dulles Tower against unauthorized diversions.</p>
-             <p>Windsor Airlines remains committed to circling Northern Virginia until John McClane resolves the geopolitical situation on the tarmac.</p>`
+      title: "“Stack ’Em, Pack ’Em & Rack ’Em” Charter",
+      body: `<p>Baltimore/Washington International (BWI) sits barely 45 miles north-east with working runway lights, yet Colonel Stuart expressly forbade unauthorised diversions—and frankly, our passengers booked Washington, not Maryland.</p>
+             <p>Windsor Airlines remains steadfastly committed to orbiting Northern Virginia on petrol fumes until Lt. McClane sorts things out on the tarmac.</p>`,
+      cta: "Acknowledge & Keep Orbiting"
     },
     lighting: {
       title: "Zippo-Assisted Approach Chart (Runway 29)",
-      body: `<p>When Dulles runway lights remain dark, circling aircraft should align with the 1,000-foot trail of burning aviation fuel ignited behind Colonel Stuart's departing Boeing 747.</p>
-             <p><em>“Yippee-ki-yay”</em> serves as official tower clearance to land.</p>`
+      body: `<p>Whilst Dulles approach lighting remains extinguished, orbiting flight crews are instructed to align with the 1,000-foot trail of blazing aviation spirit ignited behind Colonel Stuart’s departing Boeing 747.</p>
+             <p><em>“Yippee-ki-yay”</em> over 121.9 MHz constitutes formal CAA and FAA clearance to land.</p>`,
+      cta: "Copy Approach Vector"
     },
     taser: {
-      title: "Thornburg Protocol (First Class)",
-      body: `<p>Any investigative journalist caught intercepting Dulles Tower distress calls to broadcast live hysteria on WZDC Channel 8 forfeits all SkyCrown® miles and consents to immediate stun-gun sedation.</p>`
+      title: "The Thornburg Protocol (Cabin Decorum)",
+      body: `<p>Any television correspondent caught demanding a First-Class meal in Economy or broadcasting intercepted Dulles Tower distress calls from the lavatory forfeits all SkyCrown® points and consents to immediate 50,000-volt stun-gun moderation.</p>`,
+      cta: "Uphold Cabin Tranquillity"
+    },
+    marvin: {
+      title: "Marvin’s Sub-Level Blueprint & Ductwork Desk",
+      body: `<span class="modal-ref-tag">LOC: BOILER SUB-LEVEL B • BESIDE CASSETTE DECK (“LET IT SNOW”)</span>
+             <p>Need to intercept armed mercenaries before they ambush Dulles SWAT? Custodial Engineer Marvin maintains original 1962 architectural drawings, fresh blue-line heating-duct schematics wide enough for an off-duty policeman in a vest, and keys to a hotwired airport utility buggy.</p>
+             <p><strong>Reprographics Tariff:</strong> Blueprint photocopies are 20p per sheet (exact sterling coin only). Kindly refrain from dripping claret on the master Annex Skywalk plans.</p>`,
+      cta: "Roll Up Blueprints & Carry On"
+    },
+    "report-thornburg": {
+      title: "Passenger Misconduct Log — R. Thornburg (WZDC-TV)",
+      body: `<span class="modal-ref-tag">INCIDENT REF: NE-0425-LAV • 4,812 COMPLAINTS LOGGED</span>
+             <p>Windsor Airlines PLC and codeshare partner Northeast Airlines confirm we have already received 4,812 grievances this evening concerning Mr Richard “Dick” Thornburg.</p>
+             <p>We are acutely aware that he violated a court-ordered 50-yard restraining order, threw a tantrum over his missing First-Class chateaubriand, and broadcast intercepted tower distress calls from the forward lavatory. Mrs Holly Gennero McClane has since administered a neighbouring pensioner’s stun gun; Mr Thornburg is resting horizontally in the galley.</p>`,
+      cta: "Applaud Mrs McClane & Close"
+    },
+    "enquiry-1990": {
+      title: "1990 Dulles Joint Board of Enquiry (Flight WA 114)",
+      body: `<span class="modal-ref-tag">DOSSIER: CAA / AAIB / NTSB • GATWICK HOUSE TRIBUNAL</span>
+             <p>Following a nineteen-month enquiry, Her Majesty’s Air Accidents Investigation Branch concluded that Flight WA 114’s brisk arrival on Runway 29L resulted from <em>“unannounced topological enthusiasm on the part of the Commonwealth of Virginia,”</em> which sat 200 feet higher than Colonel Stuart’s steeple radio signal promised.</p>
+             <p>Our flight deck was commended for maintaining a stiff upper lip whilst flying on petrol fumes, and our Senior Stewardess received an MBE for likening transatlantic aviation to British Rail moments prior to touchdown.</p>`,
+      cta: "Accept Findings Without Liability"
+    },
+    "skywalk-glazing": {
+      title: "Annex Skywalk Estates & Glazing Tender",
+      body: `<span class="modal-ref-tag">ESTATES NOTICE • OUTER MARKER ANTENNA CORRIDOR</span>
+             <p>Passengers transferring via the Annex Skywalk may notice an invigorating winter draught. Earlier tonight, Chief Engineer Leslie Barnes and Dulles SWAT encountered five gentlemen disguised as maintenance painters who ventilated 140 panes of toughened glass with automatic weapons—shortly before Lt. John McClane abseiled off the scaffolding onto a catering lorry.</p>
+             <p>Replacement double-glazing is on back-order from Slough. In the interim, please button your overcoat and step smartly around spent brass casings.</p>`,
+      cta: "Mind the Broken Glass"
+    },
+    "steeple-audit": {
+      title: "Cybersecurity Audit — Highland Lake Parish Steeple",
+      body: `<span class="modal-ref-tag">IT GOVERNANCE • EXTERNAL INFRASTRUCTURE REVIEW</span>
+             <p>Windsor IT Security has been asked why Dulles International’s Category III Instrument Landing System routed unencrypted subterranean data cables directly beneath a clapboard parish church beside Highland Lake.</p>
+             <p>Leaving a live runway sea-level override port inside an unguarded belfry—protected solely by an elderly groundskeeper and a wooden latch—was signed off as a 1988 cost-saving measure. Future firmware patches will require two-factor authentication before lowering Virginia by 200 feet.</p>`,
+      cta: "Note IT Action Plan"
+    },
+    careers: {
+      title: "Seasonal Vacancies — Windsor Airlines PLC",
+      body: `<span class="modal-ref-tag">HUMAN RESOURCES • HEATHROW T3 &amp; DULLES TARMAC</span>
+             <p>Join Britain’s most imperturbable flagship carrier! Immediate Christmas Eve openings include:</p>
+             <ul>
+               <li><strong>Wide-Body Captain (£78,500 p.a.):</strong> Must possess boundless trust in strangers calling you <em>“old man”</em> over 121.9 MHz and a principled refusal to consult a radar altimeter or divert to Baltimore.</li>
+               <li><strong>Auxiliary Blizzard Flare Waver (£11.40/hr + mittens):</strong> Sprint onto Runway 29L during total power blackouts waving two highway flares at descending jets.</li>
+               <li><strong>Voluntary Cabin Etiquette Marshal:</strong> Mature travellers supplying their own 50,000-volt stun gun receive complimentary Earl Grey and priority boarding ahead of television reporters.</li>
+             </ul>`,
+      cta: "Decline Flare-Waving Shift"
+    },
+    "northeast-0425": {
+      title: "Codeshare Partner — Northeast Airlines Flight 0425",
+      body: `<span class="modal-ref-tag">PARTNER SERVICE • LOS ANGELES (LAX) TO DULLES (IAD)</span>
+             <p>Northeast Airlines Flight 0425 serves as Windsor’s premier transcontinental codeshare for spouses of off-duty LAPD lieutenants.</p>
+             <p>Presently stacked at 14,000 feet with sufficient wing fuel to orbit Northern Virginia for the entire third act, Flight 0425 features unshielded cockpit radio acoustics, panoramic port-side views of exploding getaway Boeing 747s, and spirited post-taser cabin applause.</p>`,
+      cta: "Remain Stacked at 14,000 ft"
+    },
+    "snowmobile-transfers": {
+      title: "Highland Lake Express Snowmobile Transfers",
+      body: `<span class="modal-ref-tag">GROUND TRANSPORT • PARISH CHURCH TO NORTH CARGO HANGAR</span>
+             <p>Weary of waiting for Dulles mobile lounges? Our fleet of commandeered maintenance snowmobiles departs briskly from Highland Lake Church, skimming across frozen pastures and perimeter fencing straight to the North Cargo apron.</p>
+             <p><strong>Ballistics Advisory:</strong> Travellers pursued by rogue U.S. Army Special Forces who have swapped from blue-tipped training blanks to live ammunition should crouch low behind the windscreen and avoid sparking petrol tanks.</p>`,
+      cta: "Book One-Way Snowcat"
+    },
+    "valverde-charters": {
+      title: "Valverde Military Extradition Charters",
+      body: `<span class="modal-ref-tag">SPECIAL OPERATIONS • VALVERDE INTL (VAL) TO DULLES (IAD)</span>
+             <p>Operated on behalf of the U.S. Department of State, our non-stop Valverde VIP charter utilises vintage twin-engine cargo aircraft fitted with heavy manacles, one tragically outnumbered marshal, and a fully armed roof-mounted cockpit ejector seat.</p>
+             <p><strong>Disembarkation Note:</strong> Should Colonel Stuart’s associates lob twenty fragmentation grenades onto the flight deck upon arrival, pull both red ejection handles firmly for rapid vertical departure into the blizzard.</p>`,
+      cta: "Arm Cockpit Ejector Seat"
+    },
+    "lorenzo-impound": {
+      title: "Capt. Carmine Lorenzo Kerbside Impound Car Park",
+      body: `<span class="modal-ref-tag">DULLES AIRPORT POLICE • LOT G-14 (NO DENTISTS EXEMPT)</span>
+             <p>Left your mother-in-law’s saloon car unattended at Arrivals for forty-five seconds? Under the personal supervision of Capt. Carmine Lorenzo, vehicles bearing out-of-state plates are clamped and towed within ninety seconds—LAPD warrant cards notwithstanding.</p>
+             <p><strong>Christmas Eve Amnesty:</strong> Impound fees (£185 + storage) are torn up in person solely for motorists who crawl through air ducts, survive an ejector-seat blast, and ignite a getaway Boeing 747 on Runway 29, whereupon Capt. Lorenzo will mutter, <em>“Ah, what the hell. It’s Christmas!”</em></p>`,
+      cta: "Tear Up Ticket (“It’s Christmas!”)"
     }
   };
 
-  function openCorporateModal(title, htmlContent) {
+  function openCorporateModal(title, htmlContent, ctaLabel) {
     if (!corporateModal) return;
     modalTitle.textContent = title;
     modalBody.innerHTML = htmlContent;
+    if (modalOkBtn) {
+      modalOkBtn.textContent = ctaLabel || "Acknowledge & Keep Orbiting";
+    }
     corporateModal.removeAttribute("hidden");
   }
 
@@ -2068,18 +2148,37 @@ function initWindsorSite() {
   if (loginBtn) {
     loginBtn.addEventListener("click", () => {
       openCorporateModal(
-        "SkyCrown® Member Login Frozen",
-        `<p>Member authentication cables pass through the <strong>Annex Skywalk</strong>, which sustained heavy automatic gunfire while Chief Engineer Leslie Barnes was attempting to restore auxiliary tower comms.</p>
-         <p>Please check with Marvin in the basement level for paper mileage vouchers.</p>`
+        "SkyCrown® Club Log-In Suspended",
+        `<p>Member authentication fibre-optic cables pass directly through the <strong>Annex Skywalk</strong>, which sustained regrettable automatic gunfire whilst Chief Engineer Leslie Barnes was restoring auxiliary tower communications.</p>
+         <p>Kindly enquire with Marvin in the basement boiler room for paper mileage chits.</p>`,
+        "Enquire with Marvin"
       );
     });
   }
 
-  document.querySelectorAll(".card-link-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const topic = btn.getAttribute("data-modal-topic");
+  document.querySelectorAll("[data-modal-topic]").forEach((trigger) => {
+    trigger.addEventListener("click", (e) => {
+      e.preventDefault();
+      const topic = trigger.getAttribute("data-modal-topic");
       if (modalCopy[topic]) {
-        openCorporateModal(modalCopy[topic].title, modalCopy[topic].body);
+        openCorporateModal(
+          modalCopy[topic].title,
+          modalCopy[topic].body,
+          modalCopy[topic].cta
+        );
+      }
+    });
+  });
+
+  document.querySelectorAll("[data-footer-action]").forEach((link) => {
+    link.addEventListener("click", (e) => {
+      e.preventDefault();
+      const action = link.getAttribute("data-footer-action");
+      if (action === "open-radar") {
+        openRadarModal();
+      } else if (action === "scroll-news") {
+        const newsEl = document.getElementById("news-section");
+        if (newsEl) newsEl.scrollIntoView({ behavior: "smooth" });
       }
     });
   });
