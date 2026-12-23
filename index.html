@@ -14,7 +14,7 @@
     rel="stylesheet"
     href="https://unpkg.com/maplibre-gl@5.5.0/dist/maplibre-gl.css"
   />
-  <link rel="stylesheet" href="styles.css?v=23" />
+  <link rel="stylesheet" href="styles.css?v=26" />
 </head>
 <body>
 
@@ -58,24 +58,33 @@
         <a href="#news-section">Press Office</a>
         <a href="#faq-section">Enquiries</a>
         <a href="#skycrown">SkyCrown® Club</a>
-        <span class="lang-tag" title="United Kingdom • Pounds Sterling">
-          <svg class="uk-flag-icon" viewBox="0 0 60 30" aria-hidden="true">
-            <clipPath id="uk-s">
-              <path d="M0,0 v30 h60 v-30 z" />
-            </clipPath>
-            <clipPath id="uk-t">
-              <path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z" />
-            </clipPath>
-            <g clip-path="url(#uk-s)">
-              <path d="M0,0 v30 h60 v-30 z" fill="#012169" />
-              <path d="M0,0 L60,30 M60,0 L0,30" stroke="#ffffff" stroke-width="6" />
-              <path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#uk-t)" stroke="#c8102e" stroke-width="4" />
-              <path d="M30,0 v30 M0,15 h60" stroke="#ffffff" stroke-width="10" />
-              <path d="M30,0 v30 M0,15 h60" stroke="#c8102e" stroke-width="6" />
-            </g>
-          </svg>
-          <span>UK • EN-GB (£ GBP)</span>
-        </span>
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <a class="lang-pill active" href="index.html" lang="en-GB" aria-current="page" title="United Kingdom • Pounds Sterling">
+            <svg class="uk-flag-icon" viewBox="0 0 60 30" aria-hidden="true">
+              <clipPath id="uk-s">
+                <path d="M0,0 v30 h60 v-30 z" />
+              </clipPath>
+              <clipPath id="uk-t">
+                <path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z" />
+              </clipPath>
+              <g clip-path="url(#uk-s)">
+                <path d="M0,0 v30 h60 v-30 z" fill="#012169" />
+                <path d="M0,0 L60,30 M60,0 L0,30" stroke="#ffffff" stroke-width="6" />
+                <path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#uk-t)" stroke="#c8102e" stroke-width="4" />
+                <path d="M30,0 v30 M0,15 h60" stroke="#ffffff" stroke-width="10" />
+                <path d="M30,0 v30 M0,15 h60" stroke="#c8102e" stroke-width="6" />
+              </g>
+            </svg>
+            <span>EN-GB</span>
+          </a>
+          <a class="lang-pill" href="es.html" lang="es" title="Español • Edición Diplomática de Valverde">
+            <svg class="uk-flag-icon" viewBox="0 0 60 30" aria-hidden="true">
+              <rect width="60" height="30" fill="#aa151b" />
+              <rect y="7.5" width="60" height="15" fill="#f1bf00" />
+            </svg>
+            <span>ES</span>
+          </a>
+        </div>
       </div>
     </div>
   </div>
@@ -753,6 +762,6 @@
     src="https://unpkg.com/maplibre-gl@5.5.0/dist/maplibre-gl.js"
     async
   ></script>
-  <script src="script.js?v=26" defer></script>
+  <script src="script.js?v=27" defer></script>
 </body>
 </html>

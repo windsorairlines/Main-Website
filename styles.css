@@ -263,6 +263,38 @@ body {
   flex-shrink: 0;
 }
 
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  padding: 0.1rem;
+  border-radius: 999px;
+}
+
+.lang-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #cbd5e1;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.74rem;
+  padding: 0.12rem 0.5rem;
+  border-radius: 999px;
+}
+
+.lang-pill:hover {
+  color: var(--white);
+  text-decoration: none !important;
+}
+
+.lang-pill.active {
+  background: rgba(255, 255, 255, 0.16);
+  color: var(--white);
+}
+
 /* Sticky Airline Navigation Bar */
 .site-header {
   background-color: var(--white);
@@ -359,6 +391,87 @@ body {
   padding: 0.35rem 0.65rem;
   font-size: 1.2rem;
   cursor: pointer;
+}
+
+/* Keep Advisory & Utility bars single-row on desktop */
+.advisory-inner {
+  flex-wrap: nowrap;
+  gap: 0.75rem;
+}
+
+.advisory-summary {
+  flex: 1 1 auto;
+  min-width: 0;
+  flex-wrap: nowrap;
+  font-size: 0.84rem;
+}
+
+.advisory-summary > span:last-child {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.advisory-actions {
+  flex-shrink: 0;
+  gap: 0.6rem;
+}
+
+.advisory-pill-btn,
+.advisory-link {
+  white-space: nowrap;
+}
+
+.utility-inner {
+  flex-wrap: nowrap;
+  gap: 0.75rem;
+}
+
+.utility-inner > span:first-child {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+.utility-links {
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 0.75rem;
+}
+
+.utility-links a,
+.sea-level-pill,
+.lang-switcher {
+  white-space: nowrap;
+}
+
+.main-nav {
+  flex-shrink: 0;
+  gap: 1.1rem;
+}
+
+.main-nav a,
+.main-nav .btn-outline-navy {
+  white-space: nowrap;
+}
+
+@media (max-width: 1120px) {
+  .advisory-inner,
+  .utility-inner {
+    flex-wrap: wrap;
+  }
+
+  .advisory-summary > span:last-child,
+  .utility-inner > span:first-child {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+  }
+
+  .utility-links {
+    flex-wrap: wrap;
+  }
 }
 
 
@@ -2078,6 +2191,27 @@ body {
 .wa114-traffic-marker {
   color: #38bdf8;
   filter: drop-shadow(0 0 5px rgba(56, 189, 248, 0.65)) drop-shadow(0 2px 4px rgba(0, 0, 0, 0.9));
+}
+
+.wa114-plane-marker {
+  width: auto;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  white-space: nowrap;
+}
+
+.wa114-callsign {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: currentColor;
+  background: rgba(4, 16, 29, 0.86);
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  padding: 0.08rem 0.34rem;
 }
 
 
