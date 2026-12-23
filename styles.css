@@ -2415,7 +2415,7 @@ body {
   }
 }
 
-//* ==========================================================================
+/* ==========================================================================
    13. PRESS RELEASE / VALVERDE EXTRADITION BRIEFING
    ========================================================================== */
 
@@ -2537,10 +2537,29 @@ body {
   font-style: italic;
 }
 
-.press-back-row a.btn-primary-red
+.press-back-row a.btn-primary-red,
+.press-back-row a.btn-primary-red:visited {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  height: auto;
+  min-height: 0;
+  padding: 0.72rem 1.25rem;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
 
+.press-back-row a.btn-primary-red:hover,
+.press-back-row a.btn-primary-red:focus {
+  text-decoration: none;
+}
+
+/* Featured Valverde Briefing Callout (index.html & es.html) */
 .briefing-callout-section {
-  padding: 2rem 0 0.5rem;
+  padding: 2rem 0;
 }
 
 .briefing-callout-card {
@@ -2568,13 +2587,25 @@ body {
 }
 
 .briefing-callout-kicker {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.07em;
   color: #fef08a;
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.4rem;
+}
+
+.valverde-flag-badge {
+  width: 24px;
+  height: 16px;
+  object-fit: cover;
+  border-radius: 2px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  flex-shrink: 0;
+  display: block;
 }
 
 .briefing-callout-body h2 {
@@ -2582,6 +2613,7 @@ body {
   font-size: 1.2rem;
   line-height: 1.3;
   color: #ffffff;
+  text-wrap: balance;
 }
 
 .briefing-callout-body p {
@@ -2606,6 +2638,18 @@ body {
 }
 
 @media (max-width: 720px) {
+  .press-figure,
+  .press-figure:nth-of-type(even) {
+    float: none;
+    width: 100%;
+    max-width: 360px;
+    margin: 1.5rem auto;
+  }
+
+  .press-back-row a.btn-primary-red {
+    width: 100%;
+  }
+
   .briefing-callout-card {
     grid-template-columns: 1fr;
     padding: 1.15rem;
@@ -2621,24 +2665,28 @@ body {
   }
 }
 
-.briefing-callout-kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.07em;
-  color: #fef08a;
-  margin-bottom: 0.4rem;
+/* Modal Archival Still Exhibits */
+.modal-exhibit {
+  margin: 0 0 1.15rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #051324;
+  box-shadow: 0 4px 14px rgba(0, 27, 54, 0.14);
 }
 
-.valverde-flag-badge {
-  width: 24px;
-  height: 16px;
-  object-fit: cover;
-  border-radius: 2px;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  flex-shrink: 0;
+.modal-exhibit img {
   display: block;
+  width: 100%;
+  height: auto;
+}
+
+.modal-exhibit figcaption {
+  padding: 0.5rem 0.75rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: #cbd5e1;
+  background: #051324;
+  border-top: 1px solid #1e3a5f;
 }

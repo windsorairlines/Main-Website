@@ -2509,10 +2509,95 @@ function initWindsorSite() {
 
   const modalCopy = IS_ES ? modalCopyEs : modalCopyEn;
 
-  function openCorporateModal(title, htmlContent, ctaLabel) {
+  const modalMedia = {
+    diversion: {
+      img: "images/dulles-tower.png",
+      en: "IAD-ATC • Dulles Control Tower scope during blizzard holding pattern.",
+      es: "IAD-ATC • Radar de Torre Dulles durante la espera bajo ventisca."
+    },
+    lighting: {
+      img: "images/zippo-runway.png",
+      en: "IAD-RWY-29 • Auxiliary Zippo-ignited jet-fuel approach lighting.",
+      es: "IAD-RWY-29 • Baliza auxiliar de queroseno encendida con Zippo."
+    },
+    taser: {
+      img: "images/holly-taser.png",
+      en: "NE-0425 • 50,000-volt cabin decorum moderation in progress.",
+      es: "NE-0425 • Moderación eléctrica de 50.000 voltios en cabina."
+    },
+    marvin: {
+      img: "images/marvin-boiler.png",
+      en: "SUB-LEVEL B • Marvin’s boiler-room blueprint & ductwork archive.",
+      es: "SUBNIVEL B • Archivo de planos y conductos en la sala de Marvin."
+    },
+    "report-thornburg": {
+      img: "images/thornburg-lavatory.png",
+      en: "WZDC-TV • Unauthorised lavatory broadcast aboard Flight 0425.",
+      es: "WZDC-TV • Emisión no autorizada desde el lavabo del vuelo 0425."
+    },
+    "enquiry-1990": {
+      img: "images/wa114-cockpit.png",
+      en: "WA 114 FLIGHT DECK • Final ILS approach into Runway 29L (-200 ft).",
+      es: "CABINA WA 114 • Aproximación ILS final a la pista 29L (-200 ft)."
+    },
+    "skywalk-glazing": {
+      img: "images/skywalk-glass.png",
+      en: "ANNEX SKYWALK • Dulles SWAT & Leslie Barnes prior to glass ventilation.",
+      es: "PASARELA ANEXA • SWAT y Leslie Barnes antes del tiroteo."
+    },
+    "steeple-audit": {
+      img: "images/church-steeple.png",
+      en: "HIGHLAND LAKE • Unauthorised ILS override terminal inside parish belfry.",
+      es: "HIGHLAND LAKE • Terminal ILS no autorizado en el campanario."
+    },
+    careers: {
+      img: "images/mccalen-flares.png",
+      en: "IAD-RWY-29L • Seasonal Blizzard Flare Waver demonstrating proper form.",
+      es: "IAD-RWY-29L • Agente de bengalas en ventisca en pleno servicio."
+    },
+    "northeast-0425": {
+      img: "images/ne0425-cabin.png",
+      en: "NE-0425 • Mrs Holly Gennero McClane stacked at 14,000 ft.",
+      es: "NE-0425 • Holly Gennero McClane en espera a 14.000 pies."
+    },
+    "snowmobile-transfers": {
+      img: "images/snowmobile-chase.png",
+      en: "PERIMETER NORTH • Express snowmobile transfer toward Cargo Hangar.",
+      es: "PERÍMETRO NORTE • Traslado exprés en moto de nieve al hangar."
+    },
+    "valverde-charters": {
+      img: "images/esperanza-eject.png",
+      en: "VAL → IAD • Rapid vertical disembarkation via cockpit ejector seat.",
+      es: "VAL → IAD • Desembarque vertical rápido mediante asiento eyectable."
+    },
+    "lorenzo-impound": {
+      img: "images/lorenzo-tow.png",
+      en: "LOT G-14 • Capt. Carmine Lorenzo enforcing 90-second kerbside towing.",
+      es: "LOTE G-14 • El cap. Lorenzo supervisando la grúa en noventa segundos."
+    },
+    "skycrown-login": {
+      img: "images/skywalk-glass2.png",
+      en: "ANNEX SKYWALK • Fibre-optic authentication corridor under fire.",
+      es: "PASARELA ANEXA • Corredor de fibra óptica bajo fuego automático."
+    }
+  };
+
+  function openCorporateModal(title, htmlContent, ctaLabel, mediaItem) {
     if (!corporateModal) return;
     modalTitle.textContent = title;
-    modalBody.innerHTML = htmlContent;
+
+    let mediaHTML = "";
+    if (mediaItem && mediaItem.img) {
+      const capText = IS_ES ? mediaItem.es : mediaItem.en;
+      mediaHTML = `
+        <figure class="modal-exhibit">
+          <img src="${escapeHTML(mediaItem.img)}" alt="${escapeHTML(title)}" loading="eager" onerror="this.closest('figure').remove()" />
+          ${capText ? `<figcaption>${escapeHTML(capText)}</figcaption>` : ""}
+        </figure>
+      `;
+    }
+
+    modalBody.innerHTML = mediaHTML + htmlContent;
     if (modalOkBtn) {
       modalOkBtn.textContent = ctaLabel || (IS_ES ? "Entendido y seguir orbitando" : "Acknowledge & Keep Orbiting");
     }
@@ -2530,14 +2615,16 @@ function initWindsorSite() {
           "Acceso SkyCrown® suspendido",
           `<p>La fibra de autenticación pasa por la <strong>pasarela anexa</strong>, dañada por disparos mientras Leslie Barnes restauraba las comunicaciones.</p>
            <p>Consulte con Marvin en el sótano por vales en papel.</p>`,
-          "Consultar con Marvin"
+          "Consultar con Marvin",
+          modalMedia["skycrown-login"]
         );
       } else {
         openCorporateModal(
           "SkyCrown® Club Log-In Suspended",
           `<p>Member authentication fibre-optic cables pass directly through the <strong>Annex Skywalk</strong>, which sustained regrettable automatic gunfire whilst Chief Engineer Leslie Barnes was restoring auxiliary tower communications.</p>
            <p>Kindly enquire with Marvin in the basement boiler room for paper mileage chits.</p>`,
-          "Enquire with Marvin"
+          "Enquire with Marvin",
+          modalMedia["skycrown-login"]
         );
       }
     });
@@ -2551,7 +2638,8 @@ function initWindsorSite() {
         openCorporateModal(
           modalCopy[topic].title,
           modalCopy[topic].body,
-          modalCopy[topic].cta
+          modalCopy[topic].cta,
+          modalMedia[topic]
         );
       }
     });
