@@ -2551,7 +2551,7 @@ function initWindsorSite() {
       es: "HIGHLAND LAKE • Terminal ILS no autorizado en el campanario."
     },
     careers: {
-      img: "images/mccalen-flares.png",
+      img: "images/mcclane-flares.png",
       en: "IAD-RWY-29L • Seasonal Blizzard Flare Waver demonstrating proper form.",
       es: "IAD-RWY-29L • Agente de bengalas en ventisca en pleno servicio."
     },
