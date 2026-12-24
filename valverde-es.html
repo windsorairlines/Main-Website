@@ -156,12 +156,65 @@
     </article>
   </main>
 
+<!-- Pie corporativo -->
   <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Consultas y asistencia</h4>
+        <ul>
+          <li><a href="es.html#news-section">Sala de prensa de Nochebuena</a></li>
+          <li><a href="es.html#flight-114-notice">Telemetría del vuelo WA 114</a></li>
+          <li><a href="#marvin-blueprints" data-modal-topic="marvin">Planos del sótano de Marvin</a></li>
+          <li><a href="#report-thornburg" data-modal-topic="report-thornburg">Denunciar a Richard Thornburg</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sobre Windsor Airlines PLC</h4>
+        <ul>
+          <li><a href="#enquiry-1990" data-modal-topic="enquiry-1990">Comisión de investigación de 1990</a></li>
+          <li><a href="https://reel360.com/article/shots-fired-at-nakatomi-plaza-potential-hostage-situation/" target="_blank" rel="noopener noreferrer">
+            Archivo Nakatomi (Reel 360) ↗</a>
+          </li>
+          <li><a href="#skywalk-glazing" data-modal-topic="skywalk-glazing">Cristales de la pasarela anexa</a></li>
+          <li><a href="#steeple-audit" data-modal-topic="steeple-audit">Auditoría TI del campanario</a></li>
+          <li><a href="#careers" data-modal-topic="careers">Empleo (capitanes y bengalas)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Códigos compartidos y tierra</h4>
+        <ul>
+          <li><a href="#northeast-0425" data-modal-topic="northeast-0425">Northeast Airlines (Vuelo 0425)</a></li>
+          <li><a href="#snowmobile-transfers" data-modal-topic="snowmobile-transfers">Traslados en moto de nieve</a></li>
+          <li><a href="#valverde-charters" data-modal-topic="valverde-charters">Chárteres de extradición (Valverde)</a></li>
+          <li><a href="#lorenzo-impound" data-modal-topic="lorenzo-impound">Depósito de acera de Lorenzo</a></li>
+        </ul>
+      </div>
+      <div class="footer-brand-col">
+        <p class="footer-motto">«Yippee-Ki-Yay, estimado socio SkyCrown®.»</p>
+        <p class="footer-disclaimer">
+          <strong>Aviso de parodia:</strong> WindsorAirlines.com es un tributo humorístico inspirado en <em>Die Hard 2</em> (1990). No es una aerolínea real ni está vinculada a British Airways, American Airlines o 20th Century Studios.
+        </p>
+      </div>
+    </div>
     <div class="container footer-bottom">
-      <span>© 1990–2026 Windsor Airlines PLC (Inglaterra y Gales). Parodia inspirada en <em>Die Hard 2</em> (1990).</span>
-      <a href="es.html" style="color:#cbd5e1;">Volver a WindsorAirlines.com</a>
+      <span>© 1990–2026 Windsor Airlines PLC (Inglaterra y Gales). Altitudes aproximadas (-200 ft).</span>
+      <span>Sí, Die Hard 2 es sin duda una película navideña.</span>
     </div>
   </footer>
+
+  <!-- Modal corporativo secundario (activa los enlaces del pie) -->
+  <div id="corporate-modal" class="modal-backdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <h3 id="modal-title">Aviso de Windsor Airlines</h3>
+        <button type="button" id="modal-close" class="modal-close-btn" aria-label="Cerrar ventana">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" id="modal-ok-btn" class="btn-primary-red">Entendido y seguir orbitando</button>
+      </div>
+    </div>
+  </div>
 
   <script src="script.js?v=29" defer></script>
 </body>
